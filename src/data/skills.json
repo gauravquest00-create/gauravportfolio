@@ -1,0 +1,72 @@
+[
+  {
+    "name": "React.js",
+    "level": 90,
+    "description": "Building dynamic, component-based UIs with hooks and modern architecture."
+  },
+  {
+    "name": "JavaScript (ES6+)",
+    "level": 85,
+    "description": "Strong understanding of async logic, closures, and DOM manipulation."
+  },
+  {
+    "name": "Node.js",
+    "level": 80,
+    "description": "Backend development with REST APIs, authentication, and middleware."
+  },
+  {
+    "name": "Express.js",
+    "level": 80,
+    "description": "Building scalable server-side applications and routing."
+  },
+  {
+    "name": "MongoDB",
+    "level": 75,
+    "description": "Database design, CRUD operations, and aggregation pipelines."
+  },
+  {
+    "name": "PostgreSQL",
+    "level": 70,
+    "description": "Relational database design, joins, and complex queries."
+  },
+  {
+    "name": "Git & GitHub",
+    "level": 85,
+    "description": "Version control, collaboration, and project management."
+  },
+  {
+    "name": "Vite",
+    "level": 80,
+    "description": "Fast build tool for modern web development."
+  },
+  {
+    "name": "Tailwind CSS",
+    "level": 85,
+    "description": "Building responsive and modern UI components quickly."
+  },
+  {
+    "name": "Google Apps Script",
+    "level": 75,
+    "description": "Automation and integration with Google Workspace (Sheets, Email)."
+  },
+  {
+    "name": "REST APIs",
+    "level": 85,
+    "description": "Designing, consuming, and documenting RESTful endpoints."
+  },
+  {
+    "name": "System Architecture",
+    "level": 80,
+    "description": "Designing modular, scalable, and maintainable systems."
+  },
+  {
+    "name": "AI Prompt Engineering",
+    "level": 85,
+    "description": "Leveraging AI for code generation, debugging, and optimization."
+  },
+  {
+    "name": "Vercel / Render",
+    "level": 80,
+    "description": "Deploying and hosting web applications with CI/CD."
+  }
+]

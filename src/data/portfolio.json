@@ -1,0 +1,118 @@
+{
+  "projects": [
+    {
+      "id": "dealnexis",
+      "name": "DealNexis CRM",
+      "type": "SaaS Platform",
+      "description": "Multi-tenant CRM with automated lead management and client tracking system.",
+      "overview": "DealNexis is a comprehensive real estate CRM built to streamline lead management, property matching, and agent commission tracking. It includes an auto-deal matching engine, smart deal creation with scoring, and integrated Google Sheets sync.",
+      "features": [
+        "Auto deal matching engine (scan properties & lead requirements)",
+        "Smart note capture (voice-to-requirement conversion)",
+        "Commission breakdown and smart document management",
+        "REST API for third-party lead capture"
+      ],
+      "tech": ["React", "Node.js", "MongoDB", "Express"],
+      "live": "https://dealnexis.vercel.app/",
+      "github": "https://github.com/your-username/dealnexis"
+    },
+    {
+      "id": "luxurynest",
+      "name": "LuxuryNest",
+      "type": "Real Estate Website",
+      "description": "Real estate website with dynamic listings and automated lead capture.",
+      "overview": "LuxuryNest is a fully responsive property listing platform integrated with Google Apps Script. It automates lead storage in Google Sheets and sends email notifications, making it perfect for real estate agents.",
+      "features": [
+        "Dynamic property listings with filter options",
+        "Google Apps Script integration for auto lead capture",
+        "Email notification system for new inquiries",
+        "Mobile-first responsive design"
+      ],
+      "tech": ["React", "Google Apps Script", "CSS3"],
+      "live": "https://luxurynest.vercel.app/",
+      "github": "#"
+    },
+    {
+      "id": "webcraft",
+      "name": "WebCraft",
+      "type": "Agency Platform",
+      "description": "Portfolio and client management platform for web agency.",
+      "overview": "WebCraft is the official portfolio and service portal for my web development agency. It showcases past projects, handles client inquiries, and manages project workflows seamlessly.",
+      "features": [
+        "Client project management dashboard",
+        "Dynamic portfolio showcase",
+        "Service inquiry and contact forms",
+        "Smooth animations and modern UI"
+      ],
+      "tech": ["React", "Express", "Vite"],
+      "live": "https://webcraft-woad.vercel.app/",
+      "github": "#"
+    },
+    {
+      "id": "authify",
+      "name": "Authify",
+      "type": "Authentication System",
+      "description": "OAuth authentication system using Google and GitHub login.",
+      "overview": "Authify is a secure, scalable authentication service that integrates Google and GitHub OAuth. It handles user sessions, JWT tokens, and provides a seamless login experience for any app.",
+      "features": [
+        "Google and GitHub OAuth integration",
+        "JWT-based session management",
+        "User profile and session handling",
+        "Easy-to-integrate REST API endpoints"
+      ],
+      "tech": ["Node.js", "OAuth", "Express", "JWT"],
+      "live": "https://authify-zeta.vercel.app/",
+      "github": "#"
+    },
+    {
+      "id": "ironparadise",
+      "name": "IronParadise",
+      "type": "Gym Management",
+      "description": "Custom gym management system for member tracking.",
+      "overview": "IronParadise is a specialized web application designed for gym owners to manage memberships, track attendance, and handle subscription renewals effortlessly.",
+      "features": [
+        "Member registration and profile management",
+        "Daily attendance tracking",
+        "Subscription renewal alerts",
+        "Admin dashboard for analytics"
+      ],
+      "tech": ["React", "Node.js", "MongoDB"],
+      "live": "https://ironparadisgyms.vercel.app/",
+      "github": "#"
+    },
+    {
+      "id": "gauravassociates",
+      "name": "GauravAssociates",
+      "type": "Business Demo Site",
+      "description": "A business demo website similar to LuxuryNest, showcasing lead generation and property listings.",
+      "overview": "Gaurav Associates is a demo business website built to replicate the functionality of LuxuryNest. It serves as a template for real estate agents looking for a modern online presence.",
+      "features": [
+        "Property listing display",
+        "Lead capture via Google Apps Script",
+        "Email notifications",
+        "Clean, professional design"
+      ],
+      "tech": ["React", "Google Apps Script", "CSS3"],
+      "live": "https://gauravassociates.vercel.app/",
+      "github": "#"
+    },
+    {
+      "id": "portfolio",
+      "name": "GauravPortfolio",
+      "type": "Portfolio Website",
+      "description": "An immersive 3D interactive portfolio featuring a museum, custom cursor, theme toggle, and responsive design.",
+      "overview": "This very portfolio is a full-stack web application built with React, Three.js, and Framer Motion. It showcases my projects in a 3D museum environment, includes a custom cursor, day/night toggle, and seamless animations — demonstrating my ability to create engaging, production-ready user experiences.",
+      "features": [
+        "3D interactive museum with walkable space and exhibit frames",
+        "Custom cursor with spring physics and hover effects",
+        "Theme toggle (dark/light) with smooth transitions",
+        "Project cards with live demos and detailed info",
+        "Responsive design optimized for all screen sizes",
+        "AI-powered coding with prompt engineering and debugging"
+      ],
+      "tech": ["React", "Three.js", "Framer Motion", "React Router", "CSS Variables"],
+      "live": "https://your-portfolio.vercel.app/",  
+      "github": "https://github.com/gauravquest00-create/portfolio" 
+    }
+  ]
+}
