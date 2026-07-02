@@ -55,7 +55,7 @@ const HeroSection = () => {
           <Link to="/contact">
             <button className="btn-outline" style={{ width: "auto" }}>CONTACT ME</button>
           </Link>
-          <a href="/resume.pdf" download="Gaurav_Resume.pdf">
+          <a href="/Resume.pdf" download="Gaurav_Resume.pdf">
             <button className="btn-outline" style={{ width: "auto" }}>📄 DOWNLOAD RESUME</button>
           </a>
           {/* 👇 NEW: Explore 3D Museum Button */}
