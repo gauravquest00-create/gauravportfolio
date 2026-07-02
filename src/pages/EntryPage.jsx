@@ -201,21 +201,22 @@ const EntryPage = ({ onEnter }) => {
         />
       </Canvas>
 
-      {/* Logo – Centered, responsive */}
+      {/* 🎯 Logo + Button – Centered and Stacked */}
       <div
         style={{
           position: "absolute",
-          top: 0,
-          left: 0,
-          width: "100%",
-          height: "100%",
+          top: "50%",
+          left: "50%",
+          transform: "translate(-50%, -50%)",
           display: "flex",
-          justifyContent: "center",
+          flexDirection: "column",
           alignItems: "center",
-          pointerEvents: "none",
+          justifyContent: "center",
           zIndex: 10,
+          pointerEvents: "none", // container doesn't block clicks
         }}
       >
+        {/* Logo – increased size */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -226,60 +227,56 @@ const EntryPage = ({ onEnter }) => {
             alt="Gaurav Logo"
             style={{
               height: "auto",
-              width: "clamp(80px, 15vw, 160px)", // smaller on mobile
+              width: "clamp(180px, 35vw, 320px)", // ⬆ increased size
               objectFit: "contain",
               filter: "drop-shadow(0 0 30px var(--primary-color))",
             }}
           />
         </motion.div>
-      </div>
 
-      {/* Button – bottom right, responsive */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 0.5 }}
-        style={{
-          position: "absolute",
-          bottom: "5%",
-          right: "5%",
-          zIndex: 20,
-          pointerEvents: "auto",
-        }}
-      >
-        <motion.button
-          onClick={onEnter}
-          onMouseEnter={() => setHover(true)}
-          onMouseLeave={() => setHover(false)}
-          animate={{
-            y: hover ? 0 : [0, -10, 0],
-          }}
-          transition={{
-            y: hover
-              ? { duration: 0.2 }
-              : { duration: 2, repeat: Infinity, ease: "easeInOut" },
-          }}
-          className="entry-button"
+        {/* Button – directly below logo */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.7 }}
           style={{
-            padding: "clamp(10px, 2vw, 16px) clamp(20px, 4vw, 32px)",
-            fontSize: "clamp(0.8rem, 2vw, 1rem)",
-            borderRadius: "50px",
-            border: "2px solid var(--primary-color)",
-            background: hover ? "var(--primary-color)" : "transparent",
-            color: hover ? "var(--primary-text)" : "var(--primary-color)",
-            cursor: "pointer",
-            boxShadow: hover ? "0 0 30px var(--primary-color)" : "none",
-            transition: "all 0.3s ease",
-            fontWeight: "bold",
-            letterSpacing: "1px",
-            whiteSpace: "nowrap",
+            marginTop: "clamp(30px, 5vh, 50px)", // responsive gap
+            pointerEvents: "auto", // allow clicking
           }}
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
         >
-          Enter Portfolio
-        </motion.button>
-      </motion.div>
+          <motion.button
+            onClick={onEnter}
+            onMouseEnter={() => setHover(true)}
+            onMouseLeave={() => setHover(false)}
+            animate={{
+              y: hover ? 0 : [0, -10, 0],
+            }}
+            transition={{
+              y: hover
+                ? { duration: 0.2 }
+                : { duration: 2, repeat: Infinity, ease: "easeInOut" },
+            }}
+            style={{
+              padding: "clamp(12px, 2.5vw, 18px) clamp(28px, 5vw, 40px)",
+              fontSize: "clamp(0.9rem, 2.5vw, 1.2rem)",
+              borderRadius: "50px",
+              border: "2px solid var(--primary-color)",
+              background: hover ? "var(--primary-color)" : "transparent",
+              color: hover ? "var(--primary-text)" : "var(--primary-color)",
+              cursor: "pointer",
+              boxShadow: hover ? "0 0 30px var(--primary-color)" : "none",
+              transition: "all 0.3s ease",
+              fontWeight: "bold",
+              letterSpacing: "1px",
+              whiteSpace: "nowrap",
+            }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            Enter Portfolio
+          </motion.button>
+        </motion.div>
+      </div>
     </div>
   );
 };
