@@ -4,7 +4,7 @@ import { OrbitControls, Stars, Environment, ContactShadows } from "@react-three/
 import { useRef, useState, useMemo } from "react";
 import { useFrame } from "@react-three/fiber";
 import { motion } from "framer-motion";
-import { AdditiveBlending } from "three"; // 👈 IMPORT ADDITIVE BLENDING
+import { AdditiveBlending } from "three";
 
 // --- Spiral Galaxy Particles ---
 const Galaxy = () => {
@@ -30,11 +30,10 @@ const Galaxy = () => {
       pos[i * 3 + 1] = randomY;
       pos[i * 3 + 2] = Math.sin(angle) * r + randomZ;
 
-      // Colors: from green to purple
       const mix = r / radius;
-      cols[i * 3] = 0.13 + mix * 0.5;     // R
-      cols[i * 3 + 1] = 0.77 - mix * 0.3; // G
-      cols[i * 3 + 2] = 0.13 + mix * 0.6; // B
+      cols[i * 3] = 0.13 + mix * 0.5;
+      cols[i * 3 + 1] = 0.77 - mix * 0.3;
+      cols[i * 3 + 2] = 0.13 + mix * 0.6;
     }
     return { positions: pos, colors: cols };
   }, []);
@@ -58,14 +57,14 @@ const Galaxy = () => {
         vertexColors
         transparent
         opacity={0.8}
-        blending={AdditiveBlending} // ✅ FIXED
+        blending={AdditiveBlending}
         depthWrite={false}
       />
     </points>
   );
 };
 
-// --- Floating Particles (Small glowing dots) ---
+// --- Floating Particles ---
 const FloatingParticles = () => {
   const ref = useRef();
   const count = 800;
@@ -96,7 +95,7 @@ const FloatingParticles = () => {
         size={0.06}
         transparent
         opacity={0.4}
-        blending={AdditiveBlending} // ✅ FIXED
+        blending={AdditiveBlending}
       />
     </points>
   );
@@ -150,7 +149,6 @@ const Scene = () => {
       <Galaxy />
       <FloatingParticles />
       <PulsingRings />
-      {/* Distant orbs */}
       <mesh position={[5, 2, -8]}>
         <sphereGeometry args={[0.2, 16, 16]} />
         <meshStandardMaterial color="#00D1FF" emissive="#00D1FF" emissiveIntensity={0.5} />
@@ -203,7 +201,7 @@ const EntryPage = ({ onEnter }) => {
         />
       </Canvas>
 
-      {/* Logo – Centered */}
+      {/* Logo – Centered, responsive */}
       <div
         style={{
           position: "absolute",
@@ -228,7 +226,7 @@ const EntryPage = ({ onEnter }) => {
             alt="Gaurav Logo"
             style={{
               height: "auto",
-              width: "clamp(120px, 20vw, 240px)",
+              width: "clamp(80px, 15vw, 160px)", // smaller on mobile
               objectFit: "contain",
               filter: "drop-shadow(0 0 30px var(--primary-color))",
             }}
@@ -236,15 +234,15 @@ const EntryPage = ({ onEnter }) => {
         </motion.div>
       </div>
 
-      {/* Button – bottom right */}
+      {/* Button – bottom right, responsive */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 0.5 }}
         style={{
           position: "absolute",
-          bottom: "40px",
-          right: "40px",
+          bottom: "5%",
+          right: "5%",
           zIndex: 20,
           pointerEvents: "auto",
         }}
@@ -261,9 +259,10 @@ const EntryPage = ({ onEnter }) => {
               ? { duration: 0.2 }
               : { duration: 2, repeat: Infinity, ease: "easeInOut" },
           }}
+          className="entry-button"
           style={{
-            padding: "14px 32px",
-            fontSize: "1rem",
+            padding: "clamp(10px, 2vw, 16px) clamp(20px, 4vw, 32px)",
+            fontSize: "clamp(0.8rem, 2vw, 1rem)",
             borderRadius: "50px",
             border: "2px solid var(--primary-color)",
             background: hover ? "var(--primary-color)" : "transparent",
@@ -273,6 +272,7 @@ const EntryPage = ({ onEnter }) => {
             transition: "all 0.3s ease",
             fontWeight: "bold",
             letterSpacing: "1px",
+            whiteSpace: "nowrap",
           }}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
