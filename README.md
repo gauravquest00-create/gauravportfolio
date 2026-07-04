@@ -6,7 +6,7 @@ This is a **production-ready, interactive 3D portfolio** built to showcase my wo
 
 ---
 
-## ✨ 
+## ✨KEY FEATURES
 
 - **3D Interactive Museum** – Explore a 3D space with project exhibits, wall‑mounted frames, and a glowing chandelier that toggles day/night.
 - **Custom Cursor** – A smooth, spring‑based cursor that adapts to dark/light themes and expands on interactive elements.
