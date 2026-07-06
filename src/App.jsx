@@ -5,7 +5,7 @@ import Layout from "./components/layout/Layout";
 import ThreeBackground from "./components/ThreeBackground";
 import ScrollToTop from "./components/common/ScrollToTop";
 
-import EntryPage from "./pages/EntryPage"; // 👈 Import EntryPage
+import EntryPage from "./pages/EntryPage"; 
 import WorldHome from "./pages/WorldHome";
 import Home from "./pages/Home";
 import About from "./pages/About";
