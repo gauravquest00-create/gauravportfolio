@@ -8,7 +8,7 @@ const MuseumDoor = ({
   onEnter,
   onExit,
   exitMode = false,
-  requireLock = true, // 👈 New prop: if false, door opens directly without lock
+  requireLock = true,
 }) => {
   const [hovered, setHovered] = useState(false);
   const [locked, setLocked] = useState(requireLock); // start locked only if requireLock is true
