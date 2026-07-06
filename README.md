@@ -2,7 +2,7 @@
 
 This is a **production-ready, interactive 3D portfolio** built to showcase my work, skills, and experience. It combines modern web technologies with an immersive 3D experience, including a **walkable museum**, custom cursor, theme toggle, and smooth animations.
 
-🔗 **Live Demo:** [https://your-portfolio.vercel.app](https://your-portfolio.vercel.app) *(replace with your actual live URL)*
+🔗 **Live Demo:** https://gauravcreations.vercel.app/
 
 ---
 
